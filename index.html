@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Ariful Islam — AI Automation, Shopify &amp; SEO Expert</title>
+    <meta name="description" content="Freelance AI Automation Expert, Shopify Developer (A–Z) and SEO Specialist from Dhaka, Bangladesh. 3+ years, 50+ projects, 30+ happy clients. Available on Upwork, Fiverr and SEOClerk.">
+    <meta property="og:title" content="MD Ariful Islam — AI Automation, Shopify & SEO Expert">
+    <meta property="og:description" content="I build AI automations, high-converting Shopify stores and SEO growth systems for businesses worldwide.">
+    <meta property="og:image" content="./home.png">
+    <meta name="google-site-verification" content="WfBfzRhrfL3pJIny3ab-YkJbV6_wNseRUtN2f" />
+    <link rel="icon" href="./logo-icon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-padding-top: 80px; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            background-attachment: fixed;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; width: 100%; }
+        .font-display { font-family: 'Space Grotesk', sans-serif; }
+
+        /* ===== COLOR TOKENS — matches arif-automation-hub.pages.dev ===== */
+        :root, [data-theme="dark"] {
+            --bg-primary: #0c1929;
+            --bg-secondary: #0f2035;
+            --bg-card: #132742;
+            --bg-card-hover: #183050;
+            --card-border: #1e3a5f;
+            --text-primary: #ffffff;
+            --text-secondary: #b0c4de;
+            --text-muted: #7a9cc6;
+            --nav-bg: rgba(12, 25, 41, 0.9);
+            --electric-blue: #2563eb;
+            --neon-cyan: #06b6d4;
+            --cyan-glow: #22d3ee;
+            --gradient-blue: linear-gradient(135deg, #2563eb, #06b6d4);
+            --shadow-color: rgba(0, 0, 0, 0.4);
+            --shadow-glow: rgba(37, 99, 235, 0.15);
+            --hero-glow1: rgba(37, 99, 235, 0.14);
+            --hero-glow2: rgba(6, 182, 212, 0.1);
+            --grid-line: rgba(37, 99, 235, 0.05);
+            --chip-bg: rgba(6, 182, 212, 0.12);
+            --chip-border: rgba(6, 182, 212, 0.3);
+        }
+        [data-theme="light"] {
+            --bg-primary: linear-gradient(135deg, #dbeafe 0%, #cffafe 100%);
+            --bg-secondary: linear-gradient(135deg, #c7ddfb 0%, #bdf0f8 100%);
+            --bg-card: rgba(255, 255, 255, 0.6);
+            --bg-card-hover: rgba(255, 255, 255, 0.78);
+            --card-border: rgba(37, 99, 235, 0.22);
+            --text-primary: #0c1929;
+            --text-secondary: #335577;
+            --text-muted: #5a7aa3;
+            --nav-bg: rgba(219, 234, 254, 0.85);
+            --electric-blue: #2563eb;
+            --neon-cyan: #0891b2;
+            --cyan-glow: #0e7490;
+            --gradient-blue: linear-gradient(135deg, #2563eb, #0891b2);
+            --shadow-color: rgba(37, 99, 235, 0.1);
+            --shadow-glow: rgba(37, 99, 235, 0.16);
+            --hero-glow1: rgba(37, 99, 235, 0.1);
+            --hero-glow2: rgba(6, 182, 212, 0.08);
+            --grid-line: rgba(37, 99, 235, 0.06);
+            --chip-bg: rgba(8, 145, 178, 0.1);
+            --chip-border: rgba(8, 145, 178, 0.3);
+        }
+        [data-theme="light"] .card { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+
+        .gradient-text {
+            background: var(--gradient-blue);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+            background: var(--nav-bg); backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--card-border);
+        }
+        header .container { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+        .logo { display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(--text-primary); flex-shrink: 0; }
+        .logo img { width: 40px; height: 40px; border-radius: 50%; }
+        nav { display: flex; align-items: center; gap: 4px; }
+        nav a { padding: 8px 13px; border-radius: 999px; font-size: 0.88rem; font-weight: 500; color: var(--text-secondary); transition: all 0.3s; white-space: nowrap; }
+        nav a:hover, nav a.active { color: var(--text-primary); background: var(--bg-card); }
+        .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+        .theme-toggle {
+            background: var(--bg-card); border: 1px solid var(--card-border); color: var(--text-secondary);
+            width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center;
+            font-size: 1.2rem; cursor: pointer; transition: all 0.3s;
+        }
+        .theme-toggle:hover { color: var(--neon-cyan); border-color: var(--neon-cyan); }
+        .menu-toggle { display: none; background: none; border: none; color: var(--text-primary); font-size: 1.8rem; cursor: pointer; }
+        .nav-cta { display: inline-flex; }
+        @media (max-width: 1180px) { nav a { padding: 8px 10px; font-size: 0.82rem; } .nav-cta { display: none; } }
+        @media (max-width: 900px) { nav a { padding: 7px 8px; font-size: 0.78rem; } }
+        @media (max-width: 768px) {
+            .menu-toggle { display: block; }
+            nav {
+                position: fixed; top: 72px; left: 0; width: 100%; flex-direction: column; padding: 20px; gap: 4px;
+                background: var(--bg-primary); border-bottom: 1px solid var(--card-border); box-shadow: 0 20px 40px var(--shadow-color);
+                transform: translateY(-120%); transition: transform 0.35s ease;
+            }
+            nav.active { transform: translateY(0); }
+            nav a { width: 100%; text-align: center; padding: 14px; font-size: 1rem; border-radius: 10px; }
+        }
+
+        /* ===== SECTION COMMON ===== */
+        section { padding: 72px 0; position: relative; }
+        @media (max-width: 1024px) { section { padding: 56px 0; } }
+        @media (max-width: 640px) { section { padding: 44px 0; } }
+        .section-alt { background: var(--bg-secondary); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border); }
+        .section-head { text-align: center; max-width: 720px; margin: 0 auto 44px; }
+        .section-label {
+            display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+            font-size: 0.75rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+            color: var(--neon-cyan); background: var(--chip-bg); border: 1px solid var(--chip-border); margin-bottom: 14px;
+        }
+        .section-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 700; color: var(--text-primary); line-height: 1.2; margin-bottom: 14px; }
+        .section-subtitle { font-size: 1.05rem; color: var(--text-secondary); }
+
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px; padding: 12px 26px; border-radius: 12px;
+            font-size: 0.95rem; font-weight: 600; transition: all 0.3s; cursor: pointer; border: none; white-space: nowrap;
+        }
+        .btn-primary { background: var(--gradient-blue); color: #fff; box-shadow: 0 4px 20px var(--shadow-glow); }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(37,99,235,0.35); }
+        .btn-outline { background: var(--bg-card); color: var(--text-primary); border: 1px solid var(--card-border); }
+        .btn-outline:hover { border-color: var(--neon-cyan); color: var(--neon-cyan); }
+        .btn-whatsapp { background: #25d366; color: #fff; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,211,102,0.35); }
+        .btn-sm { padding: 9px 16px; font-size: 0.85rem; border-radius: 10px; }
+
+        .card {
+            background: var(--bg-card); border: 1px solid var(--card-border); border-radius: 20px;
+            box-shadow: 0 4px 24px var(--shadow-color); transition: all 0.35s;
+        }
+        .card:hover { transform: translateY(-5px); border-color: var(--neon-cyan); box-shadow: 0 10px 32px var(--shadow-color), 0 0 0 1px var(--shadow-glow); }
+
+        /* ===== HERO ===== */
+        #hero { min-height: 100vh; display: flex; align-items: center; overflow: hidden; padding-top: 96px; padding-bottom: 60px;
+            background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+            background-size: 48px 48px; }
+        #hero::before { content: ''; position: absolute; top: -200px; right: -150px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, var(--hero-glow1), transparent 70%); pointer-events: none; }
+        #hero::after { content: ''; position: absolute; bottom: -200px; left: -150px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, var(--hero-glow2), transparent 70%); pointer-events: none; }
+        .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center; position: relative; z-index: 1; }
+        .hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: var(--neon-cyan); background: var(--chip-bg); border: 1px solid var(--chip-border); margin-bottom: 20px; }
+        .hero-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px rgba(34,197,94,0.25); animation: pulse 1.8s infinite; }
+        @keyframes pulse { 0%,100% { box-shadow: 0 0 0 4px rgba(34,197,94,0.25);} 50% { box-shadow: 0 0 0 8px rgba(34,197,94,0.05);} }
+        .hero-text h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.3rem, 5vw, 3.6rem); font-weight: 700; color: var(--text-primary); line-height: 1.12; margin-bottom: 14px; }
+        .hero-text .roles { font-size: 1.05rem; color: var(--text-primary); font-weight: 500; margin-bottom: 18px; display: flex; flex-wrap: wrap; gap: 8px 14px; }
+        .hero-text .roles span { display: inline-flex; align-items: center; gap: 6px; }
+        .hero-text .roles i { color: var(--neon-cyan); }
+        .hero-text p.lead { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 28px; max-width: 560px; }
+        .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+        .hire-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+        .hire-row .lbl { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-muted); font-weight: 600; margin-right: 4px; }
+        .mp-pill {
+            display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+            background: var(--bg-card); border: 1px solid var(--card-border); color: var(--text-primary); transition: all 0.3s;
+        }
+        .mp-pill:hover { border-color: var(--neon-cyan); transform: translateY(-2px); }
+        .mp-pill .mp-ic { width: 20px; height: 20px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; color: #fff; font-family: 'Space Grotesk', sans-serif; }
+        .mp-upwork { background: #14a800; }
+        .mp-fiverr { background: #1dbf73; }
+        .mp-seoclerk { background: #2563eb; }
+
+        .hero-image { display: flex; justify-content: center; }
+        .hero-image-wrapper { position: relative; width: 420px; height: 420px; }
+        .hero-orb { position: absolute; inset: 0; border-radius: 50%; }
+        .hero-orb .glow { position: absolute; inset: 6%; border-radius: 50%; background: radial-gradient(circle, rgba(37,99,235,0.35), rgba(6,182,212,0.12) 55%, transparent 72%); filter: blur(18px); animation: orbPulse 4s ease-in-out infinite; }
+        .hero-orb .arc { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .hero-orb .arc.a1 { animation: spin 14s linear infinite; }
+        .hero-orb .arc.a2 { animation: spin 18s linear infinite reverse; inset: 7%; width: 86%; height: 86%; }
+        .hero-orb .disc { position: absolute; inset: 11%; border-radius: 50%; background: var(--bg-card); border: 1px solid var(--card-border); overflow: hidden; box-shadow: 0 20px 60px var(--shadow-color), inset 0 0 0 1px rgba(255,255,255,0.04); }
+        [data-theme="light"] .hero-orb .disc { background: transparent; border-color: rgba(37,99,235,0.18); box-shadow: 0 20px 50px rgba(37,99,235,0.12); }
+        [data-theme="light"] .hero-orb .disc::before { background: radial-gradient(circle at 50% 25%, rgba(255,255,255,0.35), transparent 65%); }
+        [data-theme="light"] .hero-orb .glow { background: radial-gradient(circle, rgba(37,99,235,0.22), rgba(6,182,212,0.1) 55%, transparent 72%); }
+        .hero-orb .disc::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 25%, var(--hero-glow1), transparent 65%); }
+        .hero-orb .disc img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; transform: scale(1.06); }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        @keyframes orbPulse { 0%,100% { opacity: 0.7; transform: scale(0.97); } 50% { opacity: 1; transform: scale(1.04); } }
+        @keyframes floatA { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+        @keyframes numBlink { 0%,100% { transform: scale(1); opacity: 1; filter: drop-shadow(0 0 0 rgba(34,211,238,0)); } 50% { transform: scale(1.14); opacity: 0.75; filter: drop-shadow(0 0 10px rgba(34,211,238,0.7)); } }
+        .hero-stats {
+            position: absolute; bottom: -34px; left: 50%; transform: translateX(-50%); display: flex;
+            background: transparent; border: 1px solid var(--card-border); border-radius: 16px; overflow: hidden;
+            box-shadow: 0 10px 40px var(--shadow-color); backdrop-filter: blur(10px);
+        }
+        .hero-stats .stat { text-align: center; padding: 14px 22px; animation: floatA 3.6s ease-in-out infinite; }
+        .hero-stats .stat:nth-child(2) { animation-delay: 0.6s; }
+        .hero-stats .stat:nth-child(3) { animation-delay: 1.2s; }
+        .hero-stats .stat-num { display: inline-block; animation: numBlink 1.8s ease-in-out infinite; transition: transform 0.3s; }
+        .hero-stats .stat:nth-child(2) .stat-num { animation-delay: 0.6s; }
+        .hero-stats .stat:nth-child(3) .stat-num { animation-delay: 1.2s; }
+        .hero-stats .stat { transition: transform 0.3s, background 0.3s; cursor: default; border-radius: 12px; }
+        .hero-stats .stat:hover { transform: scale(1.12); background: var(--chip-bg); animation-play-state: paused; }
+        .hero-stats .stat:hover .stat-num { animation: none; transform: scale(1.2); filter: drop-shadow(0 0 12px rgba(34,211,238,0.8)); }
+        @media (prefers-reduced-motion: reduce) { .hero-orb .arc, .hero-orb .glow, .hero-stats .stat, .hero-stats .stat-num { animation: none !important; } }
+        .hero-stats .stat + .stat { border-left: 1px solid var(--card-border); }
+        .hero-stats .stat-num { font-family: 'Space Grotesk', sans-serif; font-size: 1.35rem; font-weight: 700; }
+        .hero-stats .stat-label { font-size: 0.68rem; color: var(--neon-cyan); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; }
+        @media (max-width: 1024px) { .hero-grid { gap: 36px; } .hero-image-wrapper { width: 340px; height: 340px; } }
+        @media (max-width: 768px) {
+            .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 56px; }
+            .hero-text p.lead { margin-left: auto; margin-right: auto; }
+            .hero-btns, .hire-row, .hero-text .roles { justify-content: center; }
+            .hero-image { order: -1; }
+            .hero-image-wrapper { width: 270px; height: 270px; }
+            .hero-stats .stat { padding: 10px 14px; }
+            .hero-stats .stat-num { font-size: 1.05rem; }
+        }
+        @media (max-width: 480px) {
+            .hero-btns { flex-direction: column; }
+            .hero-btns .btn { width: 100%; justify-content: center; }
+            .hero-stats { width: max-content; }
+        }
+
+        /* ===== TRUSTED BY MARQUEE ===== */
+        #trusted { padding: 44px 0; overflow: hidden; }
+        .trusted-head { text-align: center; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 600; color: var(--text-muted); margin-bottom: 28px; }
+        .marquee { position: relative; }
+        .marquee::before, .marquee::after { content: ''; position: absolute; top: 0; bottom: 0; width: 90px; z-index: 2; pointer-events: none; }
+        .marquee::before { left: 0; background: linear-gradient(to right, var(--bg-secondary), transparent); }
+        .marquee::after { right: 0; background: linear-gradient(to left, var(--bg-secondary), transparent); }
+        .marquee-track { display: flex; align-items: center; width: max-content; animation: marquee 12s linear infinite; }
+        @media (min-width: 768px) { .marquee-track { animation-duration: 30s; } }
+        .marquee:hover .marquee-track { animation-play-state: paused; }
+        @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        .logo-item { display: flex; align-items: center; gap: 12px; padding: 0 28px; flex-shrink: 0; }
+        @media (min-width: 768px) { .logo-item { padding: 0 40px; } }
+        .logo-item .ic { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--bg-card); border: 1px solid var(--card-border); color: var(--neon-cyan); box-shadow: 0 2px 10px var(--shadow-color); }
+        .logo-item span { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1rem; letter-spacing: 0.5px; color: var(--text-muted); white-space: nowrap; }
+
+        /* ===== ABOUT ===== */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+        .about-images { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .about-images img { border-radius: 16px; height: 180px; width: 100%; object-fit: cover; border: 1px solid var(--card-border); transition: transform 0.3s; }
+        .about-images img:hover { transform: scale(1.03); }
+        .about-images img:first-child { grid-column: 1 / -1; height: 240px; }
+        .about-content p { margin-bottom: 16px; }
+        .about-points { display: grid; gap: 10px; margin: 20px 0; }
+        .about-points li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-secondary); font-size: 0.95rem; }
+        .about-points i { color: var(--neon-cyan); font-size: 1.2rem; margin-top: 2px; }
+        .about-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .about-tags span { padding: 6px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 500; background: var(--chip-bg); color: var(--neon-cyan); border: 1px solid var(--chip-border); }
+        @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 32px; } .about-images img { height: 150px; } .about-images img:first-child { height: 200px; } }
+
+        /* ===== SERVICES ===== */
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .service-card { overflow: hidden; display: flex; flex-direction: column; }
+        .service-card-img { height: 190px; overflow: hidden; background: #0c1929; }
+        .service-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .service-card:hover .service-card-img img { transform: scale(1.06); }
+        .service-card-body { padding: 26px; flex: 1; display: flex; flex-direction: column; }
+        .service-card-body .icon { width: 50px; height: 50px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 16px; background: var(--gradient-blue); color: #fff; margin-top: -51px; position: relative; border: 3px solid var(--bg-card); }
+        .service-card-body h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 600; color: var(--text-primary); margin-bottom: 8px; }
+        .service-card-body p { font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 16px; }
+        .service-card-body ul { display: grid; gap: 8px; margin-top: auto; }
+        .service-card-body li { display: flex; gap: 8px; align-items: flex-start; font-size: 0.88rem; color: var(--text-secondary); }
+        .service-card-body li i { color: var(--neon-cyan); margin-top: 3px; }
+        @media (max-width: 1024px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 640px) { .services-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
+
+        /* ===== WHY ME ===== */
+        .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .why-card { padding: 26px 22px; }
+        .why-card .icon { width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; background: var(--chip-bg); color: var(--neon-cyan); border: 1px solid var(--chip-border); margin-bottom: 14px; }
+        .why-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; color: var(--text-primary); margin-bottom: 6px; }
+        .why-card p { font-size: 0.88rem; color: var(--text-secondary); }
+        @media (max-width: 1024px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 520px) { .why-grid { grid-template-columns: 1fr; } }
+
+        /* ===== PORTFOLIO ===== */
+        .filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 32px; }
+        .filter-btn { padding: 8px 18px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; background: var(--bg-card); border: 1px solid var(--card-border); color: var(--text-secondary); cursor: pointer; transition: all 0.3s; font-family: inherit; }
+        .filter-btn:hover { color: var(--text-primary); }
+        .filter-btn.active { background: var(--gradient-blue); color: #fff; border-color: transparent; }
+        .portfolio-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+        .portfolio-card { overflow: hidden; display: flex; flex-direction: column; }
+        .portfolio-card.hide { display: none; }
+        .portfolio-card-img { height: 170px; overflow: hidden; position: relative; background: #0c1929; }
+        .portfolio-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+        .portfolio-card:hover .portfolio-card-img img { transform: scale(1.07); }
+        .portfolio-card-img .badge { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 999px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; background: rgba(12,25,41,0.8); color: var(--cyan-glow); border: 1px solid rgba(6,182,212,0.4); backdrop-filter: blur(6px); }
+        .portfolio-card-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
+        .portfolio-card-body h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; font-weight: 600; color: var(--text-primary); margin-bottom: 6px; }
+        .portfolio-card-body p { font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 14px; }
+        .portfolio-card-body .result { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--card-border); font-size: 0.82rem; font-weight: 600; color: var(--neon-cyan); }
+        .portfolio-card-body .result i { font-size: 1rem; }
+        .portfolio-card-body .link { margin-left: auto; color: var(--text-muted); font-weight: 500; }
+        .portfolio-card-body .link:hover { color: var(--neon-cyan); }
+        @media (max-width: 1100px) { .portfolio-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 860px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 520px) { .portfolio-grid { grid-template-columns: 1fr; } }
+
+        /* ===== PROCESS ===== */
+        .process-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; position: relative; }
+        .process-step { padding: 24px 18px; text-align: center; position: relative; }
+        .process-step .num { width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; background: var(--gradient-blue); color: #fff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; box-shadow: 0 4px 16px var(--shadow-glow); }
+        .process-step h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1rem; color: var(--text-primary); margin-bottom: 6px; }
+        .process-step p { font-size: 0.84rem; color: var(--text-secondary); }
+        @media (max-width: 1024px) { .process-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 600px) { .process-grid { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 420px) { .process-grid { grid-template-columns: 1fr; } }
+
+        /* ===== SKILLS ===== */
+        .skills-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .skill-group { padding: 24px; }
+        .skill-group h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.05rem; color: var(--text-primary); display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+        .skill-group h3 i { color: var(--neon-cyan); font-size: 1.3rem; }
+        .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .skill-tag { padding: 6px 13px; border-radius: 8px; font-size: 0.8rem; font-weight: 500; background: var(--chip-bg); border: 1px solid var(--chip-border); color: var(--text-primary); }
+        @media (max-width: 900px) { .skills-groups { grid-template-columns: 1fr; } }
+
+        /* ===== TESTIMONIALS ===== */
+        .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .testi-card { padding: 28px; display: flex; flex-direction: column; }
+        .testi-card .stars { color: #f59e0b; font-size: 1rem; margin-bottom: 12px; letter-spacing: 2px; }
+        .testi-card blockquote { font-size: 0.95rem; color: var(--text-secondary); font-style: italic; margin-bottom: 20px; flex: 1; }
+        .testi-card .who { display: flex; align-items: center; gap: 12px; }
+        .testi-card .avatar { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--gradient-blue); color: #fff; font-weight: 700; font-family: 'Space Grotesk', sans-serif; }
+        .testi-card .who strong { display: block; color: var(--text-primary); font-size: 0.95rem; }
+        .testi-card .who small { color: var(--text-muted); font-size: 0.8rem; }
+        @media (max-width: 900px) { .testi-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+
+        /* ===== HIRE ME ===== */
+        .hire-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .hire-card { padding: 30px 26px; text-align: center; }
+        .hire-card .mp-ic { width: 60px; height: 60px; border-radius: 16px; font-size: 1.6rem; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Space Grotesk', sans-serif; font-weight: 800; }
+        .hire-card h3 { font-family: 'Space Grotesk', sans-serif; color: var(--text-primary); font-size: 1.2rem; margin-bottom: 4px; }
+        .hire-card .tagline { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 18px; }
+        @media (max-width: 900px) { .hire-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; } }
+
+        /* ===== CERTIFICATIONS ===== */
+        .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .cert-card { overflow: hidden; cursor: zoom-in; display: flex; flex-direction: column; }
+        .cert-card .cert-img { position: relative; background: #fff; border-bottom: 1px solid var(--card-border); aspect-ratio: 1.414 / 1; overflow: hidden; }
+        .cert-card .cert-img img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.4s; }
+        .cert-card:hover .cert-img img { transform: scale(1.03); }
+        .cert-card .cert-img .zoom { position: absolute; right: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 10px; background: rgba(12,25,41,0.8); color: var(--cyan-glow); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; opacity: 0; transition: opacity 0.3s; }
+        .cert-card:hover .cert-img .zoom { opacity: 1; }
+        .cert-card .cert-body { padding: 16px 18px 18px; }
+        .cert-card .cert-body h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1rem; font-weight: 600; color: var(--text-primary); margin-bottom: 4px; line-height: 1.3; }
+        .cert-card .cert-body p { font-size: 0.82rem; color: var(--text-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .cert-card .cert-body p i { color: var(--neon-cyan); }
+        @media (max-width: 1024px) { .cert-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 640px) { .cert-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
+        .lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(5,12,22,0.92); display: none; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(6px); }
+        .lightbox.open { display: flex; }
+        .lightbox img { max-width: 100%; max-height: 85vh; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); background: #fff; }
+        .lightbox .lb-close { position: absolute; top: 18px; right: 18px; width: 44px; height: 44px; border-radius: 12px; background: var(--bg-card); border: 1px solid var(--card-border); color: #fff; font-size: 1.6rem; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+        .lightbox .lb-cap { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); color: #b0c4de; font-size: 0.9rem; text-align: center; padding: 0 20px; }
+
+        /* ===== RESUME ===== */
+        .resume-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: start; }
+        .resume-block { padding: 28px; margin-bottom: 20px; }
+        .resume-block-header { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--card-border); }
+        .resume-block-header i { font-size: 1.3rem; color: var(--neon-cyan); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: var(--chip-bg); border-radius: 10px; flex-shrink: 0; }
+        .resume-block-header h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; color: var(--text-primary); }
+        .resume-exp-item { padding: 14px 0; border-bottom: 1px solid var(--card-border); }
+        .resume-exp-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .resume-exp-item:first-child { padding-top: 0; }
+        .resume-exp-top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+        .resume-exp-top h4 { font-size: 1rem; font-weight: 600; color: var(--text-primary); }
+        .resume-exp-top .date { font-size: 0.8rem; color: var(--neon-cyan); font-weight: 600; white-space: nowrap; }
+        .resume-exp-item .company { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px; }
+        .resume-exp-item .desc, .resume-exp-item li { font-size: 0.88rem; color: var(--text-secondary); }
+        .resume-exp-item ul { margin-top: 6px; display: grid; gap: 4px; }
+        .resume-exp-item li { padding-left: 14px; position: relative; }
+        .resume-exp-item li::before { content: ''; position: absolute; left: 0; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: var(--neon-cyan); }
+        .cert-item { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--card-border); flex-wrap: wrap; }
+        .cert-item:last-child { border-bottom: none; }
+        .cert-item h4 { font-size: 0.92rem; color: var(--text-primary); font-weight: 600; }
+        .cert-item .cert-org { font-size: 0.8rem; color: var(--text-muted); }
+        .cert-item .cert-date { font-size: 0.8rem; color: var(--neon-cyan); font-weight: 600; }
+        .cv-card { padding: 24px; text-align: center; }
+        .cv-card iframe { width: 100%; height: 300px; border: none; border-radius: 12px; background: #fff; pointer-events: none; margin: 14px 0; }
+        .cv-card .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+        @media (max-width: 900px) { .resume-grid { grid-template-columns: 1fr; } }
+
+        /* ===== CONTACT ===== */
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .contact-list { display: grid; gap: 14px; margin-bottom: 26px; }
+        .contact-item { display: flex; align-items: center; gap: 14px; padding: 16px 18px; }
+        .contact-item .icon-box { min-width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--chip-bg); color: var(--neon-cyan); font-size: 1.3rem; border: 1px solid var(--chip-border); }
+        .contact-item h4 { font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
+        .contact-item p { font-size: 0.98rem; color: var(--text-primary); font-weight: 500; }
+        .socials { display: flex; gap: 10px; flex-wrap: wrap; }
+        .socials a { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--bg-card); border: 1px solid var(--card-border); color: var(--text-secondary); font-size: 1.25rem; transition: all 0.3s; }
+        .socials a:hover { color: var(--neon-cyan); border-color: var(--neon-cyan); transform: translateY(-3px); }
+        .contact-form { display: flex; flex-direction: column; gap: 14px; padding: 28px; }
+        .contact-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .contact-form input, .contact-form textarea, .contact-form select {
+            width: 100%; padding: 13px 16px; border-radius: 12px; background: var(--bg-primary); border: 1px solid var(--card-border);
+            color: var(--text-primary); font-family: inherit; font-size: 0.95rem; outline: none; transition: border-color 0.3s;
+        }
+        [data-theme="light"] .contact-form input, [data-theme="light"] .contact-form textarea, [data-theme="light"] .contact-form select { background: rgba(255,255,255,0.7); }
+        .contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus { border-color: var(--neon-cyan); }
+        .contact-form textarea { min-height: 130px; resize: vertical; }
+        .contact-form ::placeholder { color: var(--text-muted); }
+        @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } .contact-form .row { grid-template-columns: 1fr; } }
+        .contact-form[hidden], .contact-success[hidden], .contact-error[hidden] { display: none !important; }
+        .contact-success { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 12px; padding: 40px 28px; }
+        .contact-success i { font-size: 56px; color: var(--neon-cyan); }
+        .contact-success h3 { font-size: 1.5rem; margin: 0; }
+        .contact-success p { color: var(--text-muted); margin: 0 0 8px; max-width: 420px; }
+        .contact-error { color: #ef4444; font-size: 0.9rem; margin: 0; }
+
+        /* ===== FOOTER ===== */
+        footer { background: var(--bg-secondary); border-top: 1px solid var(--card-border); padding: 36px 0; }
+        .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+        .footer-inner p { font-size: 0.85rem; color: var(--text-muted); }
+        .footer-inner p a { color: var(--neon-cyan); }
+
+        /* ===== FLOATING WHATSAPP ===== */
+        .wa-float { position: fixed; bottom: 26px; right: 26px; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.9rem; box-shadow: 0 6px 24px rgba(37,211,102,0.45); z-index: 999; transition: transform 0.3s; }
+        .wa-float:hover { transform: scale(1.08); }
+
+        /* ===== PAGE SYSTEM ===== */
+        main section, main #hero { display: none; }
+        main section.show { display: block; }
+        main #hero.show { display: flex; }
+        .page-wrap { opacity: 1; transform: translateY(0); transition: opacity 0.22s ease, transform 0.22s ease; }
+        .page-wrap.leaving { opacity: 0; transform: translateY(-10px); }
+        .page-wrap.entering section.show { animation: pageIn 0.55s cubic-bezier(.22,.8,.3,1) both; }
+        .page-wrap.entering section.show:nth-of-type(n+2) { animation-delay: 0.06s; }
+        @keyframes pageIn { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+        #hero.show { padding-top: 96px; }
+        section.page-first { padding-top: 110px; }
+        @media (max-width: 640px) { section.page-first { padding-top: 96px; } }
+        @media (prefers-reduced-motion: reduce) { .page-wrap, .page-wrap.entering section.show { transition: none; animation: none; } }
+
+        /* ===== ANIMATIONS ===== */
+        .fade-up { opacity: 0; transform: translateY(26px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+        body, header, section, footer, .card, .theme-toggle, .socials a, .mp-pill, .skill-tag { transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease; }
+    </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="container">
+        <a href="#home" class="logo">
+            <img src="./logo-icon.png" alt="Arif logo">
+            <span>Arif<span class="gradient-text">.</span></span>
+        </a>
+        <nav id="nav">
+            <a href="#home" class="nav-link active" data-page="home">Home</a>
+            <a href="#about" class="nav-link" data-page="about">About</a>
+            <a href="#services" class="nav-link" data-page="services">Services</a>
+            <a href="#portfolio" class="nav-link" data-page="portfolio">Portfolio</a>
+            <a href="#skills" class="nav-link" data-page="skills">Skills</a>
+            <a href="#certifications" class="nav-link" data-page="certifications">Certificates</a>
+            <a href="#resume" class="nav-link" data-page="resume">Resume</a>
+            <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a href="#hire" class="btn btn-primary btn-sm nav-cta"><i class='bx bx-briefcase'></i> Hire Me</a>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme"><i class='bx bx-moon'></i></button>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><i class='bx bx-menu'></i></button>
+        </div>
+    </div>
+</header>
+
+<main class="page-wrap" id="page-wrap">
+<!-- ===== HERO ===== -->
+<section id="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <div class="hero-badge"><span class="dot"></span> Available for new projects</div>
+                <h1>Hi, I'm <span class="gradient-text">MD Ariful Islam</span></h1>
+                <div class="roles">
+                    <span><i class='bx bx-bot'></i> AI Automation Expert</span>
+                    <span><i class='bx bxl-shopify'></i> Shopify Developer</span>
+                    <span><i class='bx bx-search-alt'></i> SEO Specialist</span>
+                </div>
+                <p class="lead">I help businesses save time and sell more — with AI-powered automation, high-converting Shopify stores built end-to-end, and SEO that brings steady organic growth. 3+ years, 50+ delivered projects, clients across the US, UK, Europe and Asia.</p>
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn btn-primary"><i class='bx bx-folder-open'></i> View My Work</a>
+                    <a href="https://wa.me/8801759145811?text=Hi%20Arif%2C%20I%27d%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class='bx bxl-whatsapp'></i> Chat on WhatsApp</a>
+                </div>
+                <div class="hire-row">
+                    <span class="lbl">Hire me on</span>
+                    <a href="https://www.seoclerk.com/user/aarifnsu" target="_blank" rel="noopener" class="mp-pill"><span class="mp-ic mp-seoclerk">S</span> SEOClerk</a>
+                    <a href="https://www.upwork.com/freelancers/~011a46eec04e001f37" target="_blank" rel="noopener" class="mp-pill"><span class="mp-ic mp-upwork">U</span> Upwork</a>
+                    <a href="https://www.fiverr.com/aarif_nsu" target="_blank" rel="noopener" class="mp-pill"><span class="mp-ic mp-fiverr">F</span> Fiverr</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-orb">
+                        <div class="glow"></div>
+                        <svg class="arc a1" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="arcG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+                                <linearGradient id="arcG1b" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+                            </defs>
+                            <path d="M 45.96 3.88 L 47.33 3.75 L 48.70 3.66 L 50.08 3.62 L 51.45 3.61 L 52.83 3.65 L 54.20 3.73 L 55.57 3.85 L 56.94 4.00 L 58.31 4.20 L 59.67 4.44 L 61.02 4.72 L 62.36 5.04 L 63.70 5.40 L 65.02 5.80 L 66.33 6.24 L 67.63 6.72 L 68.92 7.24 L 70.19 7.79 L 71.44 8.38 L 72.68 9.01 L 73.90 9.68 L 75.10 10.38 L 76.27 11.12 L 77.43 11.90 L 78.56 12.70 L 79.67 13.55 L 80.76 14.42 L 81.82 15.33 L 82.85 16.27 L 83.85 17.24 L 84.83 18.24 L 85.78 19.26 L 86.69 20.32 L 87.58 21.40 L 88.43 22.51 L 89.25 23.65 L 90.04 24.81 L 90.79 25.99 L 91.51 27.20 L 92.19 28.43 L 92.83 29.67 L 93.44 30.94 L 94.01 32.23 L 94.54 33.53 L 95.04 34.85 L 95.49 36.18 L 95.91 37.53 L 96.28 38.89 L 98.42 38.37 L 96.00 43.54 L 95.11 43.66 L 91.03 40.15 L 93.17 39.64 L 92.87 38.35 L 92.54 37.08 L 92.16 35.82 L 91.75 34.56 L 91.30 33.32 L 90.81 32.10 L 90.28 30.88 L 89.72 29.69 L 89.13 28.51 L 88.50 27.34 L 87.83 26.20 L 87.13 25.07 L 86.40 23.97 L 85.63 22.88 L 84.84 21.82 L 84.01 20.78 L 83.15 19.77 L 82.26 18.78 L 81.34 17.82 L 80.39 16.89 L 79.41 15.98 L 78.41 15.10 L 77.38 14.26 L 76.32 13.44 L 75.24 12.65 L 74.14 11.90 L 73.01 11.18 L 71.86 10.49 L 70.70 9.83 L 69.51 9.21 L 68.30 8.63 L 67.08 8.08 L 65.84 7.57 L 64.58 7.09 L 63.31 6.65 L 62.03 6.25 L 60.74 5.89 L 59.43 5.56 L 58.11 5.27 L 56.79 5.03 L 55.46 4.82 L 54.12 4.65 L 52.77 4.52 L 51.43 4.43 L 50.07 4.38 L 48.72 4.37 L 47.37 4.40 L 46.02 4.47 Z" stroke-linejoin="round" fill="url(#arcG1)"/>
+                            <path d="M 54.04 96.12 L 52.67 96.25 L 51.30 96.34 L 49.92 96.38 L 48.55 96.39 L 47.17 96.35 L 45.80 96.27 L 44.43 96.15 L 43.06 96.00 L 41.69 95.80 L 40.33 95.56 L 38.98 95.28 L 37.64 94.96 L 36.30 94.60 L 34.98 94.20 L 33.67 93.76 L 32.37 93.28 L 31.08 92.76 L 29.81 92.21 L 28.56 91.62 L 27.32 90.99 L 26.10 90.32 L 24.90 89.62 L 23.73 88.88 L 22.57 88.10 L 21.44 87.30 L 20.33 86.45 L 19.24 85.58 L 18.18 84.67 L 17.15 83.73 L 16.15 82.76 L 15.17 81.76 L 14.22 80.74 L 13.31 79.68 L 12.42 78.60 L 11.57 77.49 L 10.75 76.35 L 9.96 75.19 L 9.21 74.01 L 8.49 72.80 L 7.81 71.57 L 7.17 70.33 L 6.56 69.06 L 5.99 67.77 L 5.46 66.47 L 4.96 65.15 L 4.51 63.82 L 4.09 62.47 L 3.72 61.11 L 1.58 61.63 L 4.00 56.46 L 4.89 56.34 L 8.97 59.85 L 6.83 60.36 L 7.13 61.65 L 7.46 62.92 L 7.84 64.18 L 8.25 65.44 L 8.70 66.68 L 9.19 67.90 L 9.72 69.12 L 10.28 70.31 L 10.87 71.49 L 11.50 72.66 L 12.17 73.80 L 12.87 74.93 L 13.60 76.03 L 14.37 77.12 L 15.16 78.18 L 15.99 79.22 L 16.85 80.23 L 17.74 81.22 L 18.66 82.18 L 19.61 83.11 L 20.59 84.02 L 21.59 84.90 L 22.62 85.74 L 23.68 86.56 L 24.76 87.35 L 25.86 88.10 L 26.99 88.82 L 28.14 89.51 L 29.30 90.17 L 30.49 90.79 L 31.70 91.37 L 32.92 91.92 L 34.16 92.43 L 35.42 92.91 L 36.69 93.35 L 37.97 93.75 L 39.26 94.11 L 40.57 94.44 L 41.89 94.73 L 43.21 94.97 L 44.54 95.18 L 45.88 95.35 L 47.23 95.48 L 48.57 95.57 L 49.93 95.62 L 51.28 95.63 L 52.63 95.60 L 53.98 95.53 Z" stroke-linejoin="round" fill="url(#arcG1b)"/>
+                        </svg>
+                        <svg class="arc a2" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="arcG2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+                            </defs>
+                            <g opacity="0.8">
+                            <path d="M 91.87 30.48 L 90.98 28.63 L 90.01 26.82 L 88.95 25.05 L 87.82 23.34 L 86.61 21.67 L 85.33 20.06 L 83.98 18.51 L 82.56 17.02 L 81.08 15.59 L 79.53 14.23 L 77.93 12.94 L 76.26 11.72 L 74.55 10.57 L 72.78 9.50 L 70.97 8.52 L 69.11 7.61 L 67.22 6.78 L 65.29 6.04 L 63.32 5.39 L 61.33 4.82 L 59.32 4.35 L 57.29 3.96 L 55.24 3.66 L 53.17 3.46 L 51.10 3.34 L 49.03 3.32 L 46.96 3.39 L 44.89 3.56 L 42.83 3.81 L 40.78 4.16 L 38.75 4.59 L 36.73 5.12 L 34.75 5.74 L 32.79 6.44 L 30.86 7.23 L 28.97 8.10 L 27.13 9.06 L 25.32 10.10 L 23.56 11.22 L 21.85 12.42 L 20.20 13.69 L 18.60 15.04 L 17.07 16.46 L 15.60 17.94 L 14.19 19.49 L 12.86 21.10 L 11.60 22.76 L 10.41 24.49 L 8.98 23.56 L 8.99 28.19 L 9.78 28.62 L 13.69 26.60 L 12.26 25.68 L 13.36 24.01 L 14.54 22.40 L 15.78 20.84 L 17.10 19.34 L 18.48 17.89 L 19.92 16.51 L 21.43 15.19 L 22.99 13.94 L 24.61 12.76 L 26.28 11.66 L 28.00 10.62 L 29.76 9.67 L 31.56 8.79 L 33.41 8.00 L 35.28 7.28 L 37.19 6.65 L 39.12 6.11 L 41.08 5.65 L 43.05 5.28 L 45.04 5.00 L 47.05 4.80 L 49.06 4.70 L 51.07 4.68 L 53.08 4.76 L 55.09 4.92 L 57.09 5.17 L 59.08 5.51 L 61.05 5.94 L 63.00 6.46 L 64.93 7.06 L 66.83 7.75 L 68.70 8.52 L 70.53 9.38 L 72.33 10.31 L 74.08 11.33 L 75.78 12.42 L 77.44 13.59 L 79.04 14.83 L 80.59 16.14 L 82.07 17.51 L 83.50 18.96 L 84.86 20.46 L 86.15 22.03 L 87.37 23.65 L 88.52 25.33 L 89.59 27.06 L 90.59 28.83 L 91.51 30.64 Z" stroke-linejoin="round" fill="url(#arcG2)"/>
+                            <path d="M 8.13 69.52 L 9.02 71.37 L 9.99 73.18 L 11.05 74.95 L 12.18 76.66 L 13.39 78.33 L 14.67 79.94 L 16.02 81.49 L 17.44 82.98 L 18.92 84.41 L 20.47 85.77 L 22.07 87.06 L 23.74 88.28 L 25.45 89.43 L 27.22 90.50 L 29.03 91.48 L 30.89 92.39 L 32.78 93.22 L 34.71 93.96 L 36.68 94.61 L 38.67 95.18 L 40.68 95.65 L 42.71 96.04 L 44.76 96.34 L 46.83 96.54 L 48.90 96.66 L 50.97 96.68 L 53.04 96.61 L 55.11 96.44 L 57.17 96.19 L 59.22 95.84 L 61.25 95.41 L 63.27 94.88 L 65.25 94.26 L 67.21 93.56 L 69.14 92.77 L 71.03 91.90 L 72.87 90.94 L 74.68 89.90 L 76.44 88.78 L 78.15 87.58 L 79.80 86.31 L 81.40 84.96 L 82.93 83.54 L 84.40 82.06 L 85.81 80.51 L 87.14 78.90 L 88.40 77.24 L 89.59 75.51 L 91.02 76.44 L 91.01 71.81 L 90.22 71.38 L 86.31 73.40 L 87.74 74.32 L 86.64 75.99 L 85.46 77.60 L 84.22 79.16 L 82.90 80.66 L 81.52 82.11 L 80.08 83.49 L 78.57 84.81 L 77.01 86.06 L 75.39 87.24 L 73.72 88.34 L 72.00 89.38 L 70.24 90.33 L 68.44 91.21 L 66.59 92.00 L 64.72 92.72 L 62.81 93.35 L 60.88 93.89 L 58.92 94.35 L 56.95 94.72 L 54.96 95.00 L 52.95 95.20 L 50.94 95.30 L 48.93 95.32 L 46.92 95.24 L 44.91 95.08 L 42.91 94.83 L 40.92 94.49 L 38.95 94.06 L 37.00 93.54 L 35.07 92.94 L 33.17 92.25 L 31.30 91.48 L 29.47 90.62 L 27.67 89.69 L 25.92 88.67 L 24.22 87.58 L 22.56 86.41 L 20.96 85.17 L 19.41 83.86 L 17.93 82.49 L 16.50 81.04 L 15.14 79.54 L 13.85 77.97 L 12.63 76.35 L 11.48 74.67 L 10.41 72.94 L 9.41 71.17 L 8.49 69.36 Z" stroke-linejoin="round" fill="url(#arcG2)"/>
+                            </g>
+                        </svg>
+                        <div class="disc"><img src="./home.png" alt="MD Ariful Islam"></div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat"><div class="stat-num gradient-text">3+</div><div class="stat-label">Years Exp</div></div>
+                        <div class="stat"><div class="stat-num gradient-text">50+</div><div class="stat-label">Projects</div></div>
+                        <div class="stat"><div class="stat-num gradient-text">30+</div><div class="stat-label">Clients</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TRUSTED BY ===== -->
+<section id="trusted">
+    <div class="container">
+        <p class="trusted-head">Trusted by <span class="gradient-text" style="font-weight:700">10+</span> Global Clients</p>
+    </div>
+    <div class="marquee">
+        <div class="marquee-track" id="marquee-track">
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/><path d="M12 20c0-4 8-4 8-8a4 4 0 0 0-8 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><span>StyleManiacs</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><rect x="6" y="4" width="20" height="24" rx="3" stroke="currentColor" stroke-width="2"/><path d="M12 14h8M12 18h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="9" r="2" fill="currentColor"/></svg></div><span>Chemora</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><path d="M16 6c-3 0-6 2-6 5 0 4 6 6 6 12 0-6 6-8 6-12 0-3-3-5-6-5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 26h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><span>BeautyWithThai</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><polygon points="16,4 28,12 28,24 16,28 4,24 4,12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><polygon points="16,10 22,14 22,22 16,24 10,22 10,14" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" opacity="0.5"/></svg></div><span>Kopeks</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><path d="M6 26V6l10 20L26 6v20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>NovaTech</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><path d="M8 22a6 6 0 0 1-.5-12A8 8 0 0 1 23 12h1a5 5 0 0 1 0 10H8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 18v-6m-3 3l3-3 3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>CloudSync</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><path d="M6 8h20L6 24h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>Zenith</span></div>
+            <div class="logo-item"><div class="ic"><svg width="26" height="26" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="currentColor" stroke-width="2"/><path d="M16 6v20M6 16h20" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="4" fill="currentColor" opacity="0.3"/></svg></div><span>Axion</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-images fade-up">
+                <img src="./assets/img/svc-ai.webp" alt="AI automation">
+                <img src="./assets/img/svc-seo.webp" alt="SEO analytics">
+                <img src="./assets/img/svc-shopify.webp" alt="Shopify development">
+            </div>
+            <div class="about-content fade-up">
+                <span class="section-label"><i class='bx bx-user'></i> About Me</span>
+                <h2 class="section-title">One expert. Three skills.<br>Zero hand-offs.</h2>
+                <p>I'm a freelance developer from Dhaka, Bangladesh with an MSc in Computer Science (AI) from AIUB and a BSc in CSE from North South University. I personally handle every project from the first call to the final delivery — so you always talk to the person who actually does the work.</p>
+                <p>Over the last 3+ years I've built and automated e-commerce businesses for clients in skincare, fashion, construction and tech — combining AI automation, complete Shopify store development and data-driven SEO into one streamlined service.</p>
+                <ul class="about-points">
+                    <li><i class='bx bx-check-circle'></i> Direct communication — no project managers, no middlemen</li>
+                    <li><i class='bx bx-check-circle'></i> Clear milestones, on-time delivery, unlimited revisions within scope</li>
+                    <li><i class='bx bx-check-circle'></i> Fluent English · available across US / UK / EU time zones</li>
+                </ul>
+                <div class="about-tags">
+                    <span>AI Automation</span><span>n8n &amp; Make</span><span>Shopify A–Z</span><span>Liquid</span><span>Technical SEO</span><span>WordPress</span><span>Google Analytics</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-briefcase'></i> Services</span>
+            <h2 class="section-title">What I Can Do For You</h2>
+            <p class="section-subtitle">Three core services, delivered end-to-end by one person you can reach anytime.</p>
+        </div>
+        <div class="services-grid">
+            <div class="card service-card fade-up">
+                <div class="service-card-img"><img src="./assets/img/svc-ai.webp" alt="AI Automation"></div>
+                <div class="service-card-body">
+                    <div class="icon"><i class='bx bx-bot'></i></div>
+                    <h3>AI Automation</h3>
+                    <p>Put your repetitive work on autopilot. I design AI workflows and agents that run your business 24/7.</p>
+                    <ul>
+                        <li><i class='bx bx-check'></i> Workflow automation with n8n, Make &amp; Zapier</li>
+                        <li><i class='bx bx-check'></i> AI chatbots &amp; customer-support agents</li>
+                        <li><i class='bx bx-check'></i> CRM / GoHighLevel setup &amp; lead automation</li>
+                        <li><i class='bx bx-check'></i> Order, email &amp; inventory automation for e-commerce</li>
+                        <li><i class='bx bx-check'></i> Custom AI agents with OpenAI / Claude API</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card service-card fade-up">
+                <div class="service-card-img"><img src="./assets/img/svc-shopify.webp" alt="Shopify Development"></div>
+                <div class="service-card-body">
+                    <div class="icon"><i class='bx bxl-shopify'></i></div>
+                    <h3>Shopify — Full A to Z</h3>
+                    <p>From a blank account to a store that sells. Setup, design, apps, speed and ongoing management — all covered.</p>
+                    <ul>
+                        <li><i class='bx bx-check'></i> Complete store setup &amp; product/collection structure</li>
+                        <li><i class='bx bx-check'></i> Custom theme design &amp; Liquid development</li>
+                        <li><i class='bx bx-check'></i> Figma / PSD to Shopify conversion</li>
+                        <li><i class='bx bx-check'></i> App integration, payments, shipping &amp; migration</li>
+                        <li><i class='bx bx-check'></i> Speed optimization &amp; conversion rate improvement</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card service-card fade-up">
+                <div class="service-card-img"><img src="./assets/img/svc-seo.webp" alt="SEO Services"></div>
+                <div class="service-card-body">
+                    <div class="icon"><i class='bx bx-search-alt'></i></div>
+                    <h3>SEO &amp; Growth</h3>
+                    <p>Get found by the right customers. Data-driven SEO that turns search traffic into steady revenue.</p>
+                    <ul>
+                        <li><i class='bx bx-check'></i> Technical SEO audit &amp; fixes</li>
+                        <li><i class='bx bx-check'></i> Keyword research &amp; competitor analysis</li>
+                        <li><i class='bx bx-check'></i> On-page &amp; off-page optimization</li>
+                        <li><i class='bx bx-check'></i> Shopify &amp; WordPress SEO setup</li>
+                        <li><i class='bx bx-check'></i> Google Analytics 4 &amp; Search Console reporting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WHY ME ===== -->
+<section id="why">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-star'></i> Why Work With Me</span>
+            <h2 class="section-title">Built for Busy Business Owners</h2>
+        </div>
+        <div class="why-grid">
+            <div class="card why-card fade-up"><div class="icon"><i class='bx bx-user-voice'></i></div><h3>You Talk to the Builder</h3><p>No account managers. I personally scope, build, test and deliver every project.</p></div>
+            <div class="card why-card fade-up"><div class="icon"><i class='bx bx-time-five'></i></div><h3>Fast, Reliable Delivery</h3><p>Clear milestones and realistic deadlines — most Shopify builds ship in 1–3 weeks.</p></div>
+            <div class="card why-card fade-up"><div class="icon"><i class='bx bx-line-chart'></i></div><h3>Results, Not Just Code</h3><p>Every store, automation and SEO plan is measured against sales, time saved and traffic.</p></div>
+            <div class="card why-card fade-up"><div class="icon"><i class='bx bx-support'></i></div><h3>Post-Launch Support</h3><p>I stay available after delivery for fixes, tweaks and questions — you're never left alone.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section id="portfolio">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-folder-open'></i> Portfolio</span>
+            <h2 class="section-title">Recent Projects</h2>
+            <p class="section-subtitle">A selection of client work across Shopify, AI automation and SEO.</p>
+        </div>
+        <div class="filter-bar fade-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="shopify">Shopify</button>
+            <button class="filter-btn" data-filter="ai">AI Automation</button>
+            <button class="filter-btn" data-filter="seo">SEO</button>
+        </div>
+        <div class="portfolio-grid">
+            <div class="card portfolio-card fade-up" data-cat="shopify seo">
+                <div class="portfolio-card-img"><img src="./assets/img/p-stylemaniacs.webp" alt="Style Maniacs"><span class="badge">Shopify + SEO</span></div>
+                <div class="portfolio-card-body">
+                    <h3>Style Maniacs</h3>
+                    <p>Full Shopify store management, theme customization and ongoing SEO for a skincare &amp; wellness brand.</p>
+                    <div class="result"><i class='bx bx-trending-up'></i> Steady organic growth <a href="https://stylemaniacs.com" target="_blank" rel="noopener" class="link"><i class='bx bx-link-external'></i></a></div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="shopify">
+                <div class="portfolio-card-img"><img src="./assets/img/p-beautywiththai.webp" alt="Beauty with Thai"><span class="badge">Shopify</span></div>
+                <div class="portfolio-card-body">
+                    <h3>Beauty with Thai</h3>
+                    <p>Complete Shopify build for a Thai skincare brand — custom theme, product setup, payments and SEO-ready structure.</p>
+                    <div class="result"><i class='bx bx-rocket'></i> Launched in 3 weeks <a href="https://beautywiththai.com" target="_blank" rel="noopener" class="link"><i class='bx bx-link-external'></i></a></div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="shopify">
+                <div class="portfolio-card-img"><img src="./assets/img/p-kopeks.webp" alt="Kopeks"><span class="badge">Shopify</span></div>
+                <div class="portfolio-card-body">
+                    <h3>Kopeks Theme Redesign</h3>
+                    <p>Figma-to-Shopify theme redesign with pixel-perfect sections, mobile-first layout and faster load times.</p>
+                    <div class="result"><i class='bx bx-tachometer'></i> 90+ PageSpeed score</div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="seo">
+                <div class="portfolio-card-img"><img src="./assets/img/p-chemora.webp" alt="Chemora Buildtech"><span class="badge">WordPress + SEO</span></div>
+                <div class="portfolio-card-body">
+                    <h3>Chemora Buildtech Solution</h3>
+                    <p>Corporate WordPress site with full technical and on-page SEO for a construction company.</p>
+                    <div class="result"><i class='bx bx-trending-up'></i> Top-3 local rankings <a href="https://chemorabuildtechsolution.com" target="_blank" rel="noopener" class="link"><i class='bx bx-link-external'></i></a></div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="ai">
+                <div class="portfolio-card-img"><img src="./assets/img/p-order-ai.webp" alt="AI order processing"><span class="badge">AI Automation</span></div>
+                <div class="portfolio-card-body">
+                    <h3>Smart Order Processing</h3>
+                    <p>n8n + AI workflow that reads, categorizes and routes incoming orders, with an AI chatbot answering customer queries.</p>
+                    <div class="result"><i class='bx bx-time'></i> 70% less processing time</div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="ai shopify">
+                <div class="portfolio-card-img"><img src="./assets/img/p-automation-suite.webp" alt="E-commerce automation"><span class="badge">AI Automation</span></div>
+                <div class="portfolio-card-body">
+                    <h3>E-Commerce Automation Suite</h3>
+                    <p>Connected Shopify, email marketing and inventory into one automated system with AI-driven follow-ups.</p>
+                    <div class="result"><i class='bx bx-sync'></i> Real-time sync, zero overselling</div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="shopify">
+                <div class="portfolio-card-img"><img src="./assets/img/p-migration.webp" alt="Store migration"><span class="badge">Shopify</span></div>
+                <div class="portfolio-card-body">
+                    <h3>WooCommerce → Shopify Migration</h3>
+                    <p>Migrated products, customers and orders to Shopify with URL redirects so no SEO value was lost.</p>
+                    <div class="result"><i class='bx bx-shield-quarter'></i> Zero ranking drop</div>
+                </div>
+            </div>
+            <div class="card portfolio-card fade-up" data-cat="shopify seo">
+                <div class="portfolio-card-img"><img src="./assets/img/p-speed.webp" alt="Speed optimization"><span class="badge">Shopify</span></div>
+                <div class="portfolio-card-body">
+                    <h3>Store Speed Optimization</h3>
+                    <p>Cleaned up theme code, lazy-loaded media and removed unused apps for a fashion store.</p>
+                    <div class="result"><i class='bx bx-tachometer'></i> Load time 5.2s → 1.8s</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section id="process">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-git-branch'></i> How I Work</span>
+            <h2 class="section-title">A Simple, Transparent Process</h2>
+        </div>
+        <div class="process-grid">
+            <div class="card process-step fade-up"><div class="num">1</div><h3>Discovery</h3><p>We discuss your goals, audience and what success looks like.</p></div>
+            <div class="card process-step fade-up"><div class="num">2</div><h3>Plan &amp; Quote</h3><p>You get a clear scope, timeline and fixed price — no surprises.</p></div>
+            <div class="card process-step fade-up"><div class="num">3</div><h3>Build</h3><p>I design and develop with regular progress updates and previews.</p></div>
+            <div class="card process-step fade-up"><div class="num">4</div><h3>Test &amp; Launch</h3><p>Everything is tested on all devices before going live.</p></div>
+            <div class="card process-step fade-up"><div class="num">5</div><h3>Support</h3><p>Post-launch help, training and optimization as you grow.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-code-alt'></i> Skills</span>
+            <h2 class="section-title">Tools &amp; Technologies</h2>
+        </div>
+        <div class="skills-groups">
+            <div class="card skill-group fade-up">
+                <h3><i class='bx bx-bot'></i> AI &amp; Automation</h3>
+                <div class="skill-tags"><span class="skill-tag">n8n</span><span class="skill-tag">Make.com</span><span class="skill-tag">Zapier</span><span class="skill-tag">GoHighLevel</span><span class="skill-tag">OpenAI API</span><span class="skill-tag">Claude API</span><span class="skill-tag">Prompt Engineering</span><span class="skill-tag">AI Chatbots</span><span class="skill-tag">Python</span><span class="skill-tag">REST APIs &amp; Webhooks</span></div>
+            </div>
+            <div class="card skill-group fade-up">
+                <h3><i class='bx bxl-shopify'></i> Shopify &amp; Web</h3>
+                <div class="skill-tags"><span class="skill-tag">Shopify</span><span class="skill-tag">Shopify Plus</span><span class="skill-tag">Liquid</span><span class="skill-tag">Theme Development</span><span class="skill-tag">Shopify Apps</span><span class="skill-tag">Klaviyo</span><span class="skill-tag">HTML / CSS / JavaScript</span><span class="skill-tag">Tailwind CSS</span><span class="skill-tag">WordPress</span><span class="skill-tag">Figma</span><span class="skill-tag">Git / GitHub</span></div>
+            </div>
+            <div class="card skill-group fade-up">
+                <h3><i class='bx bx-search-alt'></i> SEO &amp; Analytics</h3>
+                <div class="skill-tags"><span class="skill-tag">Technical SEO</span><span class="skill-tag">On-Page SEO</span><span class="skill-tag">Off-Page SEO</span><span class="skill-tag">Keyword Research</span><span class="skill-tag">Google Analytics 4</span><span class="skill-tag">Search Console</span><span class="skill-tag">Semrush</span><span class="skill-tag">Ahrefs</span><span class="skill-tag">Screaming Frog</span><span class="skill-tag">Competitor Analysis</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-message-rounded-dots'></i> Testimonials</span>
+            <h2 class="section-title">What Clients Say</h2>
+        </div>
+        <div class="testi-grid">
+            <div class="card testi-card fade-up">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Arif transformed our outdated website into a high-converting Shopify store. Sales increased 200% in the first month."</blockquote>
+                <div class="who"><div class="avatar">JM</div><div><strong>James Mitchell</strong><small>CEO, TechVentures USA</small></div></div>
+            </div>
+            <div class="card testi-card fade-up">
+                <div class="stars">★★★★★</div>
+                <blockquote>"The AI chatbot he built handles 80% of our customer queries automatically. Game changer for our small team!"</blockquote>
+                <div class="who"><div class="avatar">SK</div><div><strong>Sarah Klein</strong><small>COO, Nordic Commerce</small></div></div>
+            </div>
+            <div class="card testi-card fade-up">
+                <div class="stars">★★★★★</div>
+                <blockquote>"Professional, fast, and incredibly talented. He delivered our complete website and SEO setup in just 3 weeks."</blockquote>
+                <div class="who"><div class="avatar">RL</div><div><strong>Robert Lee</strong><small>Founder, CanadaFresh Co.</small></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== HIRE ME ===== -->
+<section id="hire">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-briefcase'></i> Hire Me</span>
+            <h2 class="section-title">Work With Me on Your Favorite Platform</h2>
+            <p class="section-subtitle">Verified profiles with secure payments — or contact me directly for a custom quote.</p>
+        </div>
+        <div class="hire-grid">
+            <div class="card hire-card fade-up">
+                <div class="mp-ic mp-seoclerk">S</div>
+                <h3>SEOClerk</h3>
+                <p class="tagline">Verified Seller · SEO &amp; growth services</p>
+                <a href="https://www.seoclerk.com/user/aarifnsu" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Profile <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="card hire-card fade-up">
+                <div class="mp-ic mp-upwork">U</div>
+                <h3>Upwork</h3>
+                <p class="tagline">Verified Freelancer · Hourly or fixed-price</p>
+                <a href="https://www.upwork.com/freelancers/~011a46eec04e001f37" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Profile <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="card hire-card fade-up">
+                <div class="mp-ic mp-fiverr">F</div>
+                <h3>Fiverr</h3>
+                <p class="tagline">Ready-made gigs · Quick turnaround</p>
+                <a href="https://www.fiverr.com/aarif_nsu" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Profile <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section id="certifications">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-certification'></i> Certifications</span>
+            <h2 class="section-title">Professional Certifications</h2>
+            <p class="section-subtitle">Verified training in Shopify development, SEO, AI and data — click any certificate to view it full size.</p>
+        </div>
+        <div class="cert-grid">
+            <div class="card cert-card fade-up" data-full="./assets/certs/figma-shopify.webp" data-cap="Figma to Shopify Single Landing Page Development — Go Pickle · Mar 2026">
+                <div class="cert-img"><img src="./assets/certs/figma-shopify.webp" alt="Figma to Shopify Landing Page Development certificate" loading="lazy"><span class="zoom"><i class='bx bx-expand-alt'></i></span></div>
+                <div class="cert-body"><h3>Figma to Shopify Landing Page Development</h3><p><i class='bx bx-buildings'></i> Go Pickle · Farid Rony <span>•</span> <i class='bx bx-calendar'></i> Mar 2026</p></div>
+            </div>
+            <div class="card cert-card fade-up" data-full="./assets/certs/shopify-theme.webp" data-cap="Shopify Theme Development — Ostad · Nov 2025">
+                <div class="cert-img"><img src="./assets/certs/shopify-theme.webp" alt="Shopify Theme Development certificate" loading="lazy"><span class="zoom"><i class='bx bx-expand-alt'></i></span></div>
+                <div class="cert-body"><h3>Shopify Theme Development</h3><p><i class='bx bx-buildings'></i> Ostad <span>•</span> <i class='bx bx-calendar'></i> Nov 2025</p></div>
+            </div>
+            <div class="card cert-card fade-up" data-full="./assets/certs/seo-adsense.webp" data-cap="SEO with Google AdSense — UY LAB · Aug 2025">
+                <div class="cert-img"><img src="./assets/certs/seo-adsense.webp" alt="SEO with Google AdSense certificate" loading="lazy"><span class="zoom"><i class='bx bx-expand-alt'></i></span></div>
+                <div class="cert-body"><h3>SEO with Google AdSense</h3><p><i class='bx bx-buildings'></i> UY LAB <span>•</span> <i class='bx bx-calendar'></i> Aug 2025</p></div>
+            </div>
+            <div class="card cert-card fade-up" data-full="./assets/certs/intro-ai.webp" data-cap="Introduction to Artificial Intelligence — SkillUp by Simplilearn · Nov 2022">
+                <div class="cert-img"><img src="./assets/certs/intro-ai.webp" alt="Introduction to Artificial Intelligence certificate" loading="lazy"><span class="zoom"><i class='bx bx-expand-alt'></i></span></div>
+                <div class="cert-body"><h3>Introduction to Artificial Intelligence</h3><p><i class='bx bx-buildings'></i> SkillUp by Simplilearn <span>•</span> <i class='bx bx-calendar'></i> Nov 2022</p></div>
+            </div>
+            <div class="card cert-card fade-up" data-full="./assets/certs/intro-data-science.webp" data-cap="Introduction to Data Science — SkillUp by Simplilearn · Nov 2022">
+                <div class="cert-img"><img src="./assets/certs/intro-data-science.webp" alt="Introduction to Data Science certificate" loading="lazy"><span class="zoom"><i class='bx bx-expand-alt'></i></span></div>
+                <div class="cert-body"><h3>Introduction to Data Science</h3><p><i class='bx bx-buildings'></i> SkillUp by Simplilearn <span>•</span> <i class='bx bx-calendar'></i> Nov 2022</p></div>
+            </div>
+            <div class="card cert-card fade-up" data-full="./assets/certs/intro-data-analytics.webp" data-cap="Introduction to Data Analytics — SkillUp by Simplilearn · Nov 2022">
+                <div class="cert-img"><img src="./assets/certs/intro-data-analytics.webp" alt="Introduction to Data Analytics certificate" loading="lazy"><span class="zoom"><i class='bx bx-expand-alt'></i></span></div>
+                <div class="cert-body"><h3>Introduction to Data Analytics</h3><p><i class='bx bx-buildings'></i> SkillUp by Simplilearn <span>•</span> <i class='bx bx-calendar'></i> Nov 2022</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true"><button class="lb-close" id="lb-close" aria-label="Close">&times;</button><img id="lb-img" src="" alt="Certificate"><div class="lb-cap" id="lb-cap"></div></div>
+
+<!-- ===== RESUME ===== -->
+<section id="resume">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-file'></i> Resume</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+        <div class="resume-grid">
+            <div>
+                <div class="card resume-block fade-up">
+                    <div class="resume-block-header"><i class='bx bx-briefcase'></i><h3>Work Experience</h3></div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>Web Developer &amp; SEO Expert</h4><span class="date">Jul 2026 — Sep 2026</span></div>
+                        <div class="company">Style Maniacs (IT) — 22/22 Khilji Road, Mohammadpur, Dhaka-1207</div>
+                        <div class="desc">End-to-end Shopify development and SEO strategy for a skincare e-commerce brand, using search and audience data to guide content and product decisions.</div>
+                    </div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>Shopify Web Developer</h4><span class="date">Feb 2026 — Jul 2026</span></div>
+                        <div class="company">EcomClips — Dhaka</div>
+                        <div class="desc">Custom store design, theme customization and conversion-focused Shopify builds for international clients.</div>
+                    </div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>Shopify Web Developer</h4><span class="date">Dec 2025 — Jan 2026</span></div>
+                        <div class="company">Betopia Group — Dhaka</div>
+                        <ul><li>Developed and customized Shopify themes, templates and layouts</li><li>Integrated Shopify apps and extensions for enhanced functionality</li><li>Ensured responsive, fast-loading storefronts across devices</li></ul>
+                    </div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>SEO Executive</h4><span class="date">Aug 2025 — Dec 2025</span></div>
+                        <div class="company">Bizcope Digital Ltd — Dhaka</div>
+                        <ul><li>Improved visibility through strategic SEO and keyword optimization</li><li>Ran SEO campaigns and tracked organic growth in analytics</li></ul>
+                    </div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>AI Automation &amp; Prompt Engineer</h4><span class="date">Sep 2024 — Jul 2025</span></div>
+                        <div class="company">Jeeves.Plus — Remote</div>
+                        <div class="desc">Built AI-powered automation workflows and prompt-engineering solutions for business process optimization.</div>
+                    </div>
+                </div>
+                <div class="card resume-block fade-up">
+                    <div class="resume-block-header"><i class='bx bx-graduation'></i><h3>Education</h3></div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>MSc in Computer Science (AI Major)</h4><span class="date">2021 — 2022</span></div>
+                        <div class="company">American International University–Bangladesh (AIUB)</div>
+                    </div>
+                    <div class="resume-exp-item">
+                        <div class="resume-exp-top"><h4>BSc in Computer Science &amp; Engineering</h4><span class="date">2015 — 2020</span></div>
+                        <div class="company">North South University (NSU)</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="card resume-block fade-up">
+                    <div class="resume-block-header"><i class='bx bx-certification'></i><h3>Certifications</h3></div>
+                    <div class="cert-item"><div><h4>Shopify Theme Development</h4><span class="cert-org">Ostad</span></div><span class="cert-date">Nov 2025</span></div>
+                    <div class="cert-item"><div><h4>Certificate Program in Data Science</h4><span class="cert-org">Ostad</span></div><span class="cert-date">2024</span></div>
+                    <div class="cert-item"><div><h4>Introduction to Data Science</h4><span class="cert-org">Online Course</span></div><span class="cert-date">Nov 2022</span></div>
+                    <div class="cert-item"><div><h4>Introduction to Data Analytics</h4><span class="cert-org">SkillUp by Simplilearn</span></div><span class="cert-date">Nov 2022</span></div>
+                </div>
+                <div class="card resume-block fade-up">
+                    <div class="resume-block-header"><i class='bx bx-globe'></i><h3>Languages</h3></div>
+                    <p style="color:var(--text-secondary);font-size:0.92rem"><strong style="color:var(--text-primary)">English</strong> — Fluent (speaking &amp; writing)<br><strong style="color:var(--text-primary)">Bengali</strong> — Native</p>
+                </div>
+                <div class="card cv-card fade-up">
+                    <h4 style="font-family:'Space Grotesk',sans-serif;color:var(--text-primary);font-size:1.05rem"><i class='bx bx-file-blank' style="color:var(--neon-cyan)"></i> Download My CV</h4>
+                    <iframe id="cv-frame" sandbox="allow-scripts allow-same-origin" src="https://docs.google.com/viewer?embedded=true&url=https%3A%2F%2Farifulislam.online%2Fassets%2Fcv%2FArif%2520Professional%2520CV.pdf" title="CV preview"></iframe>
+                    <div class="actions">
+                        <a id="cv-view" href="./assets/cv/Arif%20Professional%20CV.pdf" target="_blank" class="btn btn-outline btn-sm"><i class='bx bx-show'></i> View</a>
+                        <a href="./assets/cv/Arif%20Professional%20CV.pdf" download="Arif Professional CV.pdf" class="btn btn-primary btn-sm"><i class='bx bx-download'></i> Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+    <div class="container">
+        <div class="section-head fade-up">
+            <span class="section-label"><i class='bx bx-message-dots'></i> Contact</span>
+            <h2 class="section-title">Let's Build Something Great</h2>
+            <p class="section-subtitle">Tell me about your project — I usually reply within a few hours.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="fade-up">
+                <div class="contact-list">
+                    <a href="https://wa.me/8801759145811" target="_blank" rel="noopener" class="card contact-item"><div class="icon-box"><i class='bx bxl-whatsapp'></i></div><div><h4>WhatsApp</h4><p>+880 1759-145811</p></div></a>
+                    <a href="mailto:arif.frelance@gmail.com" class="card contact-item"><div class="icon-box"><i class='bx bx-envelope'></i></div><div><h4>Email</h4><p>arif.frelance@gmail.com</p></div></a>
+                    <div class="card contact-item"><div class="icon-box"><i class='bx bx-map'></i></div><div><h4>Location</h4><p>Dhaka, Bangladesh · Worldwide</p></div></div>
+                </div>
+                <div class="socials">
+                    <a href="https://www.linkedin.com/in/arif-nsu/" target="_blank" rel="noopener" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/Aarifnsu" target="_blank" rel="noopener" title="GitHub"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.youtube.com/@arif-nsu" target="_blank" rel="noopener" title="YouTube"><i class='bx bxl-youtube'></i></a>
+                    <a href="https://www.upwork.com/freelancers/~011a46eec04e001f37" target="_blank" rel="noopener" title="Upwork"><i class='bx bx-briefcase'></i></a>
+                    <a href="https://www.fiverr.com/aarif_nsu" target="_blank" rel="noopener" title="Fiverr"><i class='bx bx-store-alt'></i></a>
+                    <a href="https://www.seoclerk.com/user/aarifnsu" target="_blank" rel="noopener" title="SEOClerk"><i class='bx bx-search-alt'></i></a>
+                </div>
+            </div>
+            <form class="card contact-form fade-up" action="https://formsubmit.co/ajax/15f404213a793c0c10041d40364f3c9f" method="POST">
+                <input type="hidden" name="_subject" value="New inquiry — GitHub Portfolio">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="source" value="GitHub Portfolio (aarifnsu.github.io/arif)">
+                <input type="hidden" name="_autoresponse" value="Thank you for reaching out! I have received your message and will contact you soon, usually within a few hours. — MD Ariful Islam">
+                <div class="row">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <select name="service" required>
+                    <option value="" disabled selected>What do you need help with?</option>
+                    <option>AI Automation</option>
+                    <option>Shopify Store (new build)</option>
+                    <option>Shopify Fix / Customization</option>
+                    <option>SEO</option>
+                    <option>Something else</option>
+                </select>
+                <textarea name="message" placeholder="Tell me about your project, goals and timeline…" required></textarea>
+                <p id="contact-error" class="contact-error" role="alert" hidden>Sorry, your message could not be sent. Please try again or email me at arif.frelance@gmail.com.</p>
+                <button type="submit" class="btn btn-primary" style="align-self:flex-start;"><i class='bx bx-send'></i> Send Message</button>
+            </form>
+            <div id="contact-success" class="card contact-success" role="status" hidden>
+                <i class='bx bx-check-circle'></i>
+                <h3>Message Sent!</h3>
+                <p>Thank you for reaching out. I'll get back to you within a few hours. A confirmation email is on its way to your inbox.</p>
+                <button type="button" id="contact-again" class="btn btn-primary">Send Another Message</button>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <p>&copy; <span id="year"></span> MD Ariful Islam. All rights reserved.</p>
+            <p>Also running <a href="https://arif-automation-hub.pages.dev/" target="_blank" rel="noopener">Arif Automation Hub</a></p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/8801759145811?text=Hi%20Arif%2C%20I%27d%20like%20to%20discuss%20a%20project" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Duplicate marquee items for seamless loop
+    const track = document.getElementById('marquee-track');
+    track.innerHTML += track.innerHTML;
+
+    // Mobile menu
+    const nav = document.getElementById('nav');
+    const menuToggle = document.getElementById('menu-toggle');
+    menuToggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        menuToggle.querySelector('i').classList.toggle('bx-menu');
+        menuToggle.querySelector('i').classList.toggle('bx-x');
+    });
+    document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => {
+        nav.classList.remove('active');
+        menuToggle.querySelector('i').classList.add('bx-menu');
+        menuToggle.querySelector('i').classList.remove('bx-x');
+    }));
+
+    // ===== PAGE ROUTER (separate "pages" with transition) =====
+    const PAGES = {
+        home:           ['hero','trusted','services','why','portfolio','process','testimonials','hire'],
+        about:          ['about','why','process','skills','hire'],
+        services:       ['services','process','testimonials','hire'],
+        portfolio:      ['portfolio','testimonials','hire'],
+        skills:         ['skills','certifications'],
+        certifications: ['certifications','hire'],
+        resume:         ['resume','certifications'],
+        contact:        ['contact','hire'],
+        hire:           ['hire','contact']
+    };
+    const NAV_FOR = { hire: 'contact' };
+    const wrap = document.getElementById('page-wrap');
+    const allSections = [...document.querySelectorAll('main section')];
+    const navLinks = document.querySelectorAll('.nav-link');
+    let currentPage = null, busy = false;
+
+    function renderPage(name) {
+        const ids = PAGES[name];
+        allSections.forEach(sec => { sec.classList.remove('show','section-alt','page-first'); });
+        let alt = false, first = true;
+        ids.forEach(id => {
+            const sec = document.getElementById(id); if (!sec) return;
+            sec.classList.add('show');
+            if (id !== 'hero') {
+                if (first) { sec.classList.add('page-first'); }
+                if (alt) sec.classList.add('section-alt');
+                alt = !alt; first = false;
+            }
+            sec.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
+        });
+        // Reorder DOM so sections appear in the page's order
+        ids.forEach(id => { const sec = document.getElementById(id); if (sec) wrap.appendChild(sec); });
+        allSections.forEach(sec => { if (!ids.includes(sec.id)) wrap.appendChild(sec); });
+        const navName = NAV_FOR[name] || name;
+        navLinks.forEach(l => l.classList.toggle('active', l.dataset.page === navName));
+    }
+
+    function showPage(name, push = true) {
+        if (!PAGES[name]) name = 'home';
+        if (busy) return;
+        if (push) history.pushState({ page: name }, '', name === 'home' ? location.pathname + location.search : '#' + name);
+        if (currentPage === name) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+        busy = true;
+        const doSwitch = () => {
+            renderPage(name); currentPage = name;
+            window.scrollTo({ top: 0 });
+            wrap.classList.remove('leaving'); wrap.classList.add('entering');
+            setTimeout(() => { wrap.classList.remove('entering'); busy = false; }, 650);
+        };
+        if (currentPage === null) { doSwitch(); return; }
+        wrap.classList.add('leaving');
+        setTimeout(doSwitch, 220);
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+            const target = a.getAttribute('href').slice(1);
+            if (PAGES[target]) { e.preventDefault(); showPage(target); return; }
+            const t = document.getElementById(target);
+            if (t && t.classList.contains('show')) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+        });
+    });
+    window.addEventListener('popstate', e => showPage((e.state && e.state.page) || location.hash.slice(1) || 'home', false));
+    showPage(location.hash.slice(1) || 'home', false);
+    history.replaceState({ page: currentPage }, '', currentPage === 'home' ? location.pathname + location.search : '#' + currentPage);
+
+    // Fade-up on scroll
+    const io = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+
+    // Portfolio filter
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const f = btn.dataset.filter;
+            document.querySelectorAll('.portfolio-card').forEach(c => {
+                c.classList.toggle('hide', f !== 'all' && !c.dataset.cat.split(' ').includes(f));
+            });
+        });
+    });
+
+    // Certificate lightbox
+    const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
+    document.querySelectorAll('.cert-card').forEach(c => c.addEventListener('click', () => {
+        lbImg.src = c.dataset.full; lbCap.textContent = c.dataset.cap; lb.classList.add('open'); document.body.style.overflow = 'hidden';
+    }));
+    function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+    document.getElementById('lb-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+    // Theme toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = themeToggle.querySelector('i');
+    function setTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        themeIcon.className = t === 'light' ? 'bx bx-moon' : 'bx bx-sun';
+        try { localStorage.setItem('theme', t); } catch (e) {}
+    }
+    let saved = 'light';
+    try { saved = localStorage.getItem('theme') || 'light'; } catch (e) {}
+    setTheme(saved);
+    themeToggle.addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light'));
+
+    // Contact form: send via FormSubmit AJAX and show the result on the page
+    (function () {
+        const form = document.querySelector('.contact-form');
+        if (!form) return;
+        const success = document.getElementById('contact-success');
+        const errorBox = document.getElementById('contact-error');
+        const btn = form.querySelector('button[type="submit"]');
+        const btnHtml = btn.innerHTML;
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            errorBox.hidden = true;
+            btn.disabled = true;
+            btn.innerHTML = "<i class='bx bx-loader-alt bx-spin'></i> Sending...";
+            const data = Object.fromEntries(new FormData(form).entries());
+            data._subject = 'New inquiry — GitHub Portfolio — ' + (data.name || '');
+            data._replyto = data.email;
+            data._autoresponse = 'Thank you for reaching out! I have received your message and will contact you soon, usually within a few hours. — MD Ariful Islam';
+            try {
+                const res = await fetch('https://formsubmit.co/ajax/15f404213a793c0c10041d40364f3c9f', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                const out = await res.json().catch(() => ({}));
+                if (!res.ok || String(out.success) !== 'true') throw new Error(out.message || 'failed');
+                form.reset();
+                form.hidden = true;
+                success.hidden = false;
+            } catch (err) {
+                errorBox.hidden = false;
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = btnHtml;
+            }
+        });
+        document.getElementById('contact-again').addEventListener('click', () => {
+            success.hidden = true;
+            form.hidden = false;
+        });
+    })();
+</script>
+</body>
+</html>
